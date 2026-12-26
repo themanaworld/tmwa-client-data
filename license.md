@@ -249,7 +249,7 @@ File | Artists | Licenses
 `graphics/items/equipment/head/devcap.png` | Black Don | GPLv2
 `graphics/items/equipment/head/earmuffs.png` | Lizandra | GPLv2, CC BY-SA 3.0
 `graphics/items/equipment/head/eggshell-hat.png` | Kyon | GPLv2
-`graphics/items/equipment/head/elf-nightcap.png` | Lien | GPLv2
+`graphics/items/equipment/head/elf-nightcap.png` | Lien, Lizandra | GPLv2
 `graphics/items/equipment/head/eyepatch.png` | Yosuhara | GPLv2
 `graphics/items/equipment/head/fairy_hat.png` | Goku | GPLv2
 `graphics/items/equipment/head/fancyhat.png` | Crush | GPLv2, CC BY-SA 3.0
@@ -357,7 +357,6 @@ File | Artists | Licenses
 `graphics/items/equipment/weapon/dagger-rockknive.png` | Adarias | GPLv2
 `graphics/items/equipment/weapon/dagger-setzer.png` | Adarias | GPLv2
 `graphics/items/equipment/weapon/dagger-sharpknife.png` | EJlol | GPLv2, CC BY-SA 3.0
-`graphics/items/equipment/weapon/dagger-shortsword.png` | Irukard | GPLv2, CC BY-SA 3.0
 `graphics/items/equipment/weapon/dagger-stiletto.png` | Irukard | GPLv2, CC BY-SA 3.0
 `graphics/items/equipment/weapon/floydbook.png` | Ledmitz | GPLv2, CC BY-SA 3.0
 `graphics/items/equipment/weapon/kidbook.png` | Wombat, Salmondine, Enchilado | GPLv2
@@ -389,11 +388,28 @@ File | Artists | Licenses
 `graphics/items/equipment/weapon/sword-sabre.png` | Modanung | GPLv2, CC BY-SA 3.0
 `graphics/items/equipment/weapon/sword-sandcutter.png` | Adarias | GPLv2
 `graphics/items/equipment/weapon/sword-scimitar.png` | Adarias | GPLv2
+`graphics/items/equipment/weapon/sword-shortsword.png` | Irukard | GPLv2, CC BY-SA 3.0
 `graphics/items/equipment/weapon/sword-sword.png` | Irukard | GPLv2, CC BY-SA 3.0
 `graphics/items/equipment/weapon/slingshot-icon.png` | wushin | GPLv2, CC BY-SA 3.0
 `graphics/items/equipment/weapon/sword-dead.png` | Wombat, wushin | GPLv2, CC BY-SA 3.0
 `graphics/items/equipment/weapon/wand.png` | wushin | GPLv2, CC BY-SA 3.0
 `graphics/items/equipment/weapons/flintlock.png` | Skipy, Micksha | GPLv2
+
+#### Equipment icons with unverified licenses
+
+These credits apply to inventory icons under `graphics/items/equipment/`.
+The licenses for these versions still need verification.
+
+Icon | Artists and edits | Source
+---- | ----------------- | ------
+`chest/warlordplate.png` | Saphy | ee86a3f2
+`head/antlerhat.png` | Pauan, resized by Ali-G | 8ff74ff5, bb4a7d90
+`head/axehat.png` | :grey_question:, rotated by Ali-G | 9a83dc2a
+`head/eskimo.png` | TMW-BR (same artwork as Evol's `trapperhat.png`) | [Evol credits](https://git.themanaworld.org/revolt/clientdata/-/blob/516c7508bb64335bd712771079f4acd4c323d1ad/LICENSE)
+`head/nohmask.png` | Black Don | df8ed018
+`head/santabeardhat.png` | Pauan | 8ff74ff5
+`head/witch-hat2.png` | Meway's design reworked by Enchilado and Ali-G | a8c3be59, a69bdd77
+`legs/skirt.png` | Saphy (original) | 5060b2a2
 
 #### Generic
 File | Artists | Licenses
@@ -488,6 +504,7 @@ File | Artists | Licenses
 `graphics/items/generic/lazurite-shard.png` | V0id, Enchilado | GPLv2, CC BY-SA 3.0
 `graphics/items/generic/leatherball.png` | Lizandra, Salmondine, Enchilado | GPLv2
 `graphics/items/generic/leathersuitcase.png` | Nami, Enchilado | GPLv2, CC BY-SA 3.0
+`graphics/items/generic/moss.png` | Reid ([Evol Online](https://git.themanaworld.org/revolt/clientdata/-/commit/7de0bb4f4d15601addc7becf4adca1734d41ff37)) | CC BY-SA 3.0
 `graphics/items/generic/mushroomspores.png` | Reid | CC BY-SA 3.0
 `graphics/items/generic/mylarin-dust.png` | :grey_question:, FotherJ, Salmondine | GPLv2
 `graphics/items/generic/patch-leather.png` | :grey_question:, Enchilado | GPLv2
@@ -549,7 +566,7 @@ File | Artists | Licenses
 `graphics/items/generic/toothbrush.png` | Chay | GPLv2, CC BY-SA 3.0
 `graphics/items/generic/tortugashell.png` | Reid | CC BY-SA 3.0
 `graphics/items/generic/tortugashellfragment.png` | Reid | CC BY-SA 3.0
-`graphics/items/generic/transmutedflower` | Korcha, V0id, Enchilado | GPLv2, CC BY-SA 3.0
+`graphics/items/generic/transmutedflower.png` | Korcha, V0id, Enchilado | GPLv2, CC BY-SA 3.0
 `graphics/items/generic/treasurekey.png` | :grey_question:, Enchilado | GPLv2
 `graphics/items/generic/tuber.png` | Salmondine, Enchilado | GPLv2
 `graphics/items/generic/tulip.png` | Fate, Enchilado | GPLv2, CC BY-SA 3.0
@@ -749,7 +766,7 @@ File | Artists | Licenses
 `graphics/skills/focus/focus.png` | Alige, Modanung | GPLv2, CC BY-SA 3.0
 `graphics/skills/focus/mallardseye.png` | :grey_question:, Alige | GPLv2
 `graphics/skills/focus/raging.png` | :grey_question:, Alige | GPLv2
-`graphics/skills/focus/resistpoison.png` | :grey_question:, Alige | GPLv2
+`graphics/skills/focus/resistpoison.png` | Alige, Varuna, Modanung | GPLv2
 `graphics/skills/focus/speed.png` | :grey_question:, Alige | GPLv2
 `graphics/skills/magic/astral.png` | Alige | GPLv2, CC BY-SA 3.0
 `graphics/skills/magic/basic.png` | Alige | GPLv2, CC BY-SA 3.0
@@ -930,7 +947,7 @@ File | Artists | Licenses
 `graphics/sprites/equipment/head/devcap.png` | Black Don | GPLv2
 `graphics/sprites/equipment/head/earmuffs.png` | Lizandra | GPLv2, CC BY-SA 3.0
 `graphics/sprites/equipment/head/eggshell.png` | Kyon | GPLv2
-`graphics/sprites/equipment/head/elf-nightcap.png` | Lien | GPLv2
+`graphics/sprites/equipment/head/elf-nightcap.png` | Lien, Lizandra | GPLv2
 `graphics/sprites/equipment/head/eskimohat.png` | :grey_question:, Ledmitz | GPLv2, CC BY-SA 3.0
 `graphics/sprites/equipment/head/eyepatch.png` | Yosuhara | GPLv2
 `graphics/sprites/equipment/head/fairy_hat.png` | Goku | GPLv2
