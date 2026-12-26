@@ -1270,6 +1270,7 @@ File | Artists | Licenses
 `graphics/tiles/artis-lamps-x1x3.png` | Alige, Reid | GPLv2, CC BY-SA
 `graphics/tiles/barbarians_outdoor.png` | Salmondine | GPLv2
 `graphics/tiles/barbarians_yurt_x4.png` | Alige, Meway, Nami | GPLv2, CC BY-SA 3.0
+`graphics/tiles/blanc.png` | KokoroReflections, Hocus | CC BY 4.0
 `graphics/tiles/castle1.png` | Alige, EJlol, Irukard, Len, MerlinX420 | GPLv2
 `graphics/tiles/castle2.png` | Alige, EJlol, Irukard, IvanMorve Len, MerlinX420 | GPLv2
 `graphics/tiles/cave_ani_wetwall.png` | Octalot | GPLv2
