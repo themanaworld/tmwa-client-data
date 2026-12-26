@@ -1125,7 +1125,6 @@ File | Artists | Licenses
 `graphics/sprites/monsters/mouboo.png` | Yuuki | GPLv2
 `graphics/sprites/monsters/mouboo-demonic.png` | Cassy, Yuuki | GPLv2
 `graphics/sprites/monsters/moubootaur.png` | Hocus | MIT
-`graphics/sprites/monsters/montblanc.png` | KokoroReflections (piratehat.png | Fettsack | GPLv2) (cannon | AntumDeluge | CC BY 3.0, OGA BY 3.0) | CC BY 4.0
 `graphics/sprites/monsters/mushroom-moon.png` | Cassy, Yuuki | GPLv2
 `graphics/sprites/monsters/mushroom-rain.png` | Cassy, Yuuki, HoraK-FDF | GPLv2
 `graphics/sprites/monsters/mushroom-red.png` | Yuuki | GPLv2
@@ -1206,7 +1205,6 @@ File | Artists | Licenses
 ---- |:-------:|:--------:
 `graphics/sprites/npcs/airship.png` | Modanung | GPLv2
 `graphics/sprites/npcs/anon.png` | Lien, Modanung, Reid, Crush, Fother, Nami, Talaroc | CC-BY-SA 3.0
-`graphics/npcs/blanc.png` | KokoroReflections, Hocus (piratehat.png | Fettsack | GPLv2) | CC BY 4.0
 `graphics/sprites/npcs/bones.png` | FotherJ, Salmondine | GPLv2
 `graphics/sprites/npcs/childoutfits.png` | Milla, Mrgrey, Nami, Salmondine, Wombat | GPLv2
 `graphics/sprites/npcs/childposes.png` | Milla, Mrgrey, Nami, Salmondine | GPLv2
@@ -1262,6 +1260,16 @@ File | Artists | Licenses
 `graphics/sprites/npcs/xmastree-nosnow.png` | Chayenne, :grey_question:, Alige, Hal9000, Enchilado, Kekskiller, FotherJ | GPLv2
 `graphics/sprites/npcs/teapot.png` | Reid | CC-BY-SA 3.0
 
+### Mont Blanc sprites with unverified licenses
+
+Ledmitz edited both sprites under `graphics/sprites/` in 5f078069.
+The licenses below cover the individual components. The license for
+each combined sprite still needs verification.
+
+Sprite | Original artwork | Additions
+------ | ---------------- | ---------
+`monsters/montblanc.png` | Ship by KokoroReflections (CC BY 4.0) | Flag emblem from Fettsack's `piratehat.png` (GPLv2), cannon by AntumDeluge (CC BY 3.0, OGA BY 3.0)
+`npcs/blanc.png` | Shipwreck by KokoroReflections and Hocus (CC BY 4.0) | Flag emblem from Fettsack's `piratehat.png` (GPLv2)
 
 ### Tilesets
 File | Artists | Licenses
